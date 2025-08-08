@@ -1,0 +1,34 @@
+{
+  "list": [
+    {
+      "title": "University Web Upgrade",
+      "desc": "Accessibility (AAA), responsive & i18n. Bootstrap5+SCSS",
+      "thumb": "assets/images/project-1.jpg",
+      "tags": [
+        "Accessibility",
+        "Bootstrap5",
+        "SCSS"
+      ]
+    },
+    {
+      "title": "Finance Site Renewal",
+      "desc": "Security & cross‑browser, LCP improved by 30%",
+      "thumb": "assets/images/project-2.jpg",
+      "tags": [
+        "Performance",
+        "Cross‑browser",
+        "Optimization"
+      ]
+    },
+    {
+      "title": "Duty‑Free Promotions",
+      "desc": "Swiper11 interactions, lead time 3 days→1 day",
+      "thumb": "assets/images/project-3.jpg",
+      "tags": [
+        "Swiper11",
+        "RWD",
+        "Marketing"
+      ]
+    }
+  ]
+}

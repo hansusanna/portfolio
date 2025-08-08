@@ -1,0 +1,21 @@
+{
+  "brand": "HDFS·Portfolio",
+  "nav": {
+    "home": "홈",
+    "projects": "프로젝트",
+    "about": "소개",
+    "contact": "연락처"
+  },
+  "hero": {
+    "title": "퍼블리셔 10년 + 프론트엔드 전환 중",
+    "lead": "웹 표준·접근성·반응형 기반의 고품질 UI 구현. SCSS, Bootstrap5, Swiper11, Git."
+  },
+  "sections": {
+    "projects": "프로젝트",
+    "about": "소개",
+    "timeline": "경력 타임라인",
+    "skills": "스킬 배지",
+    "testimonials": "추천사",
+    "contact": "연락처"
+  }
+}

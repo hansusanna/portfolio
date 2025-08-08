@@ -1,0 +1,6 @@
+// abstracts/_mixins.scss
+@mixin responsive-title{
+  line-height:1.1;
+  @media (min-width:768px){font-size:3rem}
+  @media (min-width:1024px){font-size:var(--event-tit)}
+}

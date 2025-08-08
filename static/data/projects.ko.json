@@ -1,0 +1,34 @@
+{
+  "list": [
+    {
+      "title": "대학 웹 고도화",
+      "desc": "접근성 인증(AAA), 반응형·다국어. Bootstrap5+SCSS",
+      "thumb": "assets/images/project-1.jpg",
+      "tags": [
+        "Accessibility",
+        "Bootstrap5",
+        "SCSS"
+      ]
+    },
+    {
+      "title": "금융권 리뉴얼",
+      "desc": "보안·크로스브라우징, LCP 30% 개선",
+      "thumb": "assets/images/project-2.jpg",
+      "tags": [
+        "Performance",
+        "Cross‑browser",
+        "Optimization"
+      ]
+    },
+    {
+      "title": "면세점 프로모션",
+      "desc": "Swiper11 인터랙션, 리드타임 3일→1일",
+      "thumb": "assets/images/project-3.jpg",
+      "tags": [
+        "Swiper11",
+        "RWD",
+        "Marketing"
+      ]
+    }
+  ]
+}

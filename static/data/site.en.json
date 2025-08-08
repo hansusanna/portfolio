@@ -1,0 +1,21 @@
+{
+  "brand": "HDFS·Portfolio",
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "10y Publisher → Frontend in progress",
+    "lead": "High‑quality UI with standards, accessibility, RWD. SCSS, Bootstrap5, Swiper11, Git."
+  },
+  "sections": {
+    "projects": "Projects",
+    "about": "About",
+    "timeline": "Career Timeline",
+    "skills": "Skill Badges",
+    "testimonials": "Testimonials",
+    "contact": "Contact"
+  }
+}
