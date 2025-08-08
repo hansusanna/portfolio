@@ -1,0 +1,44 @@
+:root{
+  --brand: #0d6efd;
+  --text: #212529;
+  --muted: #6c757d;
+  --bg-soft: #f8f9fa;
+  --radius-2xl: 1.25rem;
+  --event-tit: 4rem;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family: 'Pretendard Variable', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  color: var(--text);
+}
+
+/* Hero */
+.hero-title{
+  background: linear-gradient(90deg, hsl(174 95% 45%), hsl(345 85% 68%), hsl(174 95% 45%));
+  -webkit-background-clip:text;
+  background-clip:text;
+  color: transparent;
+  line-height: 1.1;
+}
+
+/* Swiper sizing & pagination */
+.mySwiper{--swiper-navigation-size: 24px}
+.mySwiper .swiper-slide img{display:block;width:100%;height:auto}
+.mySwiper .swiper-pagination-bullet{opacity:1;margin:0 .25rem;border-radius:.25rem;background-color:hsla(0,0%,100%,.5);width:.5rem;height:.5rem;transition:width .3s ease-in-out}
+.mySwiper .swiper-pagination-bullet-active{width:20px;background-color:#fff}
+
+/* Project cards */
+.project-card .card-img-top{aspect-ratio: 16/9; object-fit: cover}
+
+/* Utilities */
+.rounded-4{border-radius: var(--radius-2xl)!important}
+.py-lg-6{padding-top:6rem!important;padding-bottom:6rem!important}
+
+@media (min-width: 768px){
+  .hero-title{font-size:3rem}
+}
+@media (min-width: 1024px){
+  .hero-title{font-size: var(--event-tit)}
+}
